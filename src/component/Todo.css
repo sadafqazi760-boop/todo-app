@@ -1,0 +1,110 @@
+
+body {
+  margin: 0px;
+  padding: 0px;
+  font-family: Arial, Helvetica, sans-serif;
+  background:linear-gradient(135deg, #74ebd5, #9face6); ;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  min-height: 100vh;
+  padding-top: 50px;
+}
+
+.App {
+  background: #fff;
+  width: 400px;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+  text-align: center;
+}
+
+
+.App h1 {
+  margin-bottom: 20px;
+  color: #333;
+}
+
+
+input {
+  width: 68%;
+  padding: 10px;
+  font-size: 16px;
+  border: 2px solid #ddd;
+  border-radius: 6px;
+  outline: none;
+  transition: 0.3s;
+}
+
+input:focus {
+  border-color: #4CAF50;
+}
+
+
+button {
+  padding: 10px 15px;
+  margin-left: 8px;
+  background: #4CAF50;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 15px;
+  transition: 0.3s;
+}
+
+button:hover {
+  background: #28214f;
+}
+
+
+ul {
+  list-style: none;
+  padding: 0;
+  margin-top: 20px;
+}
+
+
+.todo-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #f4f4f4;
+  padding: 12px;
+  margin-bottom: 10px;
+  border-radius: 8px;
+  transition: 0.3s;
+}
+
+.todo-item:hover {
+  background: #e8e8e8;
+}
+
+.remove-btn:hover {
+  background:green;
+}
+@media (max-width: 480px) {
+  .App {
+    width: 90%;
+    padding: 20px;
+  }
+
+  input {
+    width: 60%;
+  }
+
+  button {
+    margin-top: 10px;
+  }
+
+  .todo-item {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .remove-btn {
+    margin-top: 10px;
+    margin-left: 0;
+  }
+}
